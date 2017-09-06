@@ -24,10 +24,9 @@ Likely easiest way to create a new repository is to create it first on Github, c
 
 2. On your new repository page, click *Clone or download* button and copy the address in shown input field. You can use either https or ssh. Https is easier but SSH is easier to use after initial configuration. [Instructions for SSH setup can be found here.](https://help.github.com/articles/connecting-to-github-with-ssh/)
 
-3. Clone your repository to your local computer with command line (or some graphical user interface such as Sourcetree). In Rstudio, an easy way is to click *File > New Project > Version control > Git* and fill in the Repository URL you copied from Github page, and input name for project directory and its location on your computer. Click next and RStudio should create a new folder with repository set up for you!
+3. Clone your repository to your local computer with command line (or some graphical user interface such as Sourcetree). In Rstudio, an easy way is to click *File > New Project > Version control > Git* and fill in the Repository URL you copied from Github page, and input name for project directory and its location on your computer. Click next and RStudio should create a new folder with repository set up for you! Now you can add files to your local repository freely. 
 
 ### Notes:
 It is usually a good practice to create repository to a new directory rather than one with existing files.
-
 
 
