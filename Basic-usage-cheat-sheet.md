@@ -1,0 +1,10 @@
+At the beginning Git might be a bit overwhelming but after a while the basic usage should become quite straightforward. You just need to understand few basic concepts and terms. Most common terms are explained here as well as the most common work flows you'll need. In the examples *RStudio* Git client is used but you may as well use any other client such as Sourcetree or command line. Some tasks still require a bit of command line magic but don't worry, it is not that difficult :)
+
+## Important terms and concepts
+[Github Glossary](https://help.github.com/articles/github-glossary/) has excellent short explanations of most terms, so you probably should peek there too. Here are the most important ones though.
+
+## Commit
+> A commit, or "revision", is an individual change to a file (or set of files). It's like when you save a file, except with Git, every time you save it creates a unique ID (a.k.a. the "SHA" or "hash") that allows you to keep record of what changes were made when and by who. Commits usually contain a commit message which is a brief description of what changes were made.
+
+Basically commit is an unit of changes in your Git history of changes. Each time you have done a new feature, or something important, you should create a new commit with descriptive commit message explaining what you did and why. This helps you and other people looking through your code to figure out what you did back in 12.7.2017 seven months ago and why :slightly_smiling_face: 
+
