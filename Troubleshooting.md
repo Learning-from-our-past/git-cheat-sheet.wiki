@@ -18,4 +18,12 @@ Usually this happens when your change history in remote repository and your loca
 If you use multiple computers, just always try to pull the changes from the remote at the beginning of your work session. This makes sure that you always have up to date version of code in your local repository. You can pull the changes in RStudio's *Tools > Version Control > Pull branches*.
 
 ### How to solve
-Ok, so you got the error so what can you do now?
+Ok, so you got the error so what can you do now? There is few possibilities. 
+
+#### Overwrite remote changes
+If you are **absolutely** sure that your local code has everything important code and that remote is obsolete, you can overwrite it with your local commits with following command line command:
+`git push -f origin master` This command is called *force push* and it forces your local changes to a branch called master. Be extra careful with this! Since it will overwrite the changes in remote, it might delete your collaborator's work or your own previous work. Those losses can be usually recovered but that will need some more advanced Git knowledge. Still, the force push is often fine if you just check that the code you have in your local computer is correct and no work will be lost when using it.
+
+#### Merge your local changes to the remote
+In case the remote contains important code you do not want to lose, you have to merge the code to the one in the master branch. This is called resolving a conflict. For now this should be rather rare case when you are working alone, so probably easiest way is to just push your local changes to a new branch in remote with this command:
+`git push master:some-branch` Just replace the `some-branch` with some other name. Then hit me up with a message in Slack and I can see what's going on and either resolve it for you or guide you through it.
