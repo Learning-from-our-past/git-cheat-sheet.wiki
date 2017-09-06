@@ -26,6 +26,8 @@ Here is the most basic work flow of things you have to do each time you have mad
 4. Write a descriptive commit message on the top right text field. Usually it is a good idea to write what you did and why. For example:
 > Add linear correlation listing between attributes
 > Listed correlations between different attributes in data to figure out if there is any strong linear correlations.
+5. Click Commit. Then click "Push" button on top right corner of the window to push your new commit to the Github.
 
+Note that you can do any amount of commits before pushing them to the Github.
 
 
