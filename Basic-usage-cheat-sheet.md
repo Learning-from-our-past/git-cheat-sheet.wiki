@@ -18,7 +18,14 @@ Updating your remote repository is called pushing. During pushing, your local re
 When starting to work on your local computer, you likely want to have the freshest copy from the remote repository. Pulling is the opposite of pushing, basically you fetch the version of files from remote repository. Note that this will work only if the remote has changes you do not have in your local computer. This means that you **do not** lose your local commits or changes even if they are not in the remote so trying to pull is usually safe operation.
 
 ## Making a commit and pushing changes to Github
-Here is the most basic work flow of things you have to do each time you have made changes you want to show in the Github. Both RStudio and command line instructions are given.
+Here is the most basic work flow of things you have to do each time you have made changes you want to show in the Github.
+
+1. Edit your code to do whatever you want.
+2. In RStudio click *Tools > Version Control > Commit*
+3. In Opening window you see list of files you have changed and on top left. Check the "Staged" checkbox for all files you wish to commit. Or stage individual lines in the difference listing.
+4. Write a descriptive commit message on the top right text field. Usually it is a good idea to write what you did and why. For example:
+> Add linear correlation listing between attributes
+> Listed correlations between different attributes in data to figure out if there is any strong linear correlations.
 
 
 
